@@ -1,0 +1,33 @@
+# AlmaLinux 9.8 is a pinned point release; the rolling /almalinux/ tree drops
+# it once a newer point release ships. Keep the base image and packages aligned.
+[alma-appstream]
+name=AlmaLinux $releasever - AppStream
+baseurl=https://vault.almalinux.org/9.8/AppStream/$basearch/os/
+enabled=1
+gpgcheck=1
+gpgkey=https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9
+priority=20
+
+[alma-baseos]
+name=AlmaLinux $releasever - BaseOS
+baseurl=https://vault.almalinux.org/9.8/BaseOS/$basearch/os/
+enabled=1
+gpgcheck=1
+gpgkey=https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9
+priority=20
+
+[alma-crb]
+name=AlmaLinux $releasever - CRB
+baseurl=https://vault.almalinux.org/9.8/CRB/$basearch/os/
+enabled=1
+gpgcheck=1
+gpgkey=https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9
+priority=20
+
+[alma-extras]
+name=AlmaLinux $releasever - Extras
+baseurl=https://vault.almalinux.org/9.8/extras/$basearch/os/
+enabled=1
+gpgcheck=1
+gpgkey=https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9
+priority=20
